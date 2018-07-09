@@ -1,8 +1,9 @@
-:information_source: Welcome to the Climbing wiki!
-
 [ :notebook: Schema](https://github.com/JordiPijuan/Climbing/wiki/Database-schema)  |  [ :green_book: Project structure](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)
 
 ***
+
+:information_source: Welcome to the Climbing wiki!
+
 
 # Index
 
