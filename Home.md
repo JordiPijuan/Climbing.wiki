@@ -12,4 +12,7 @@
    - [School entities :file_folder: ](https://github.com/JordiPijuan/Climbing/wiki/School-tables)
 
 ### Documentation
-2. [Project structure :green_book: ](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)
+1. [Project structure :green_book: ](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)
+
+### Tasks
+1. [ :wrench: ViewModels](https://github.com/JordiPijuan/Climbing/wiki/ViewModels)
