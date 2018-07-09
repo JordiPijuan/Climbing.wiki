@@ -1,4 +1,4 @@
-[ :house: Home](https://github.com/JordiPijuan/Climbing/wiki) | [ :green_book: Namespaces](https://github.com/JordiPijuan/Climbing/wiki/Namespaces) | [ :wrench: Task](https://github.com/JordiPijuan/Climbing/wiki/Tasks)
+[ :house: Home](https://github.com/JordiPijuan/Climbing/wiki/Schools-wiki) | [ :green_book: Namespaces](https://github.com/JordiPijuan/Climbing/wiki/Namespaces) | [ :wrench: Task](https://github.com/JordiPijuan/Climbing/wiki/Tasks)
 
 ***
 
