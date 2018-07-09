@@ -1,4 +1,4 @@
-[Back](https://github.com/JordiPijuan/Climbing/wiki/Database-schema)
+[Home](https://github.com/JordiPijuan/Climbing/wiki) | [Schemes](https://github.com/JordiPijuan/Climbing/wiki/Database-schema)
 
 ***
 
