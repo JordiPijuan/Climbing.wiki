@@ -2,7 +2,7 @@
 
 ***
 
-:information_source: Welcome to the Climbing wiki!
+:information_source: Welcome to the Climbing Schools wiki!
 
 
 ## Index
