@@ -5,7 +5,10 @@
 ***
 
 # Index
+
+## Schemes
 1. [Schema :notebook: ](https://github.com/JordiPijuan/Climbing/wiki/Database-schema)
    - [School entities :file_folder: ](https://github.com/JordiPijuan/Climbing/wiki/School-tables)
 
+## Documentation
 2. [Project structure :green_book: ](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)
