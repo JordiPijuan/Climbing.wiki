@@ -15,4 +15,4 @@
 1. [Project structure :green_book: ](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)
 
 ### Tasks
-1. [ :wrench: ViewModels](https://github.com/JordiPijuan/Climbing/wiki/ViewModels)
+1. [ViewModels :wrench: ](https://github.com/JordiPijuan/Climbing/wiki/ViewModels)
