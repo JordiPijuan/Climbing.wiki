@@ -15,5 +15,6 @@
 1. [Namespaces](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)
 
 ### Tasks :wrench: 
-1. [Data layer](https://github.com/JordiPijuan/Climbing/wiki/Data-Layer)
-2. [ViewModels](https://github.com/JordiPijuan/Climbing/wiki/ViewModels)
+1. [Tasks](https://github.com/JordiPijuan/Climbing/wiki/Tasks)
+   - [Data layer](https://github.com/JordiPijuan/Climbing/wiki/Data-Layer)
+   - [ViewModels](https://github.com/JordiPijuan/Climbing/wiki/ViewModels)
