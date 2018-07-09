@@ -1,4 +1,4 @@
-[Home :house: ](https://github.com/JordiPijuan/Climbing/wiki)  |  [Task :wrench: ](https://github.com/JordiPijuan/Climbing/wiki/Tasks)
+[ :house: Home](https://github.com/JordiPijuan/Climbing/wiki/Schools-wiki)  |  [ :wrench: Task](https://github.com/JordiPijuan/Climbing/wiki/Tasks)
 
 ***
 
