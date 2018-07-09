@@ -1,3 +1,5 @@
+[Back](https://github.com/JordiPijuan/Climbing/wiki)
+
 # Solution
 Climbing.Info
 
