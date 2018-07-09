@@ -5,11 +5,11 @@
 :information_source: Welcome to the Climbing wiki!
 
 
-# Index
+## Index
 
-## Schemes
+### Schemes
 1. [Schema :notebook: ](https://github.com/JordiPijuan/Climbing/wiki/Database-schema)
    - [School entities :file_folder: ](https://github.com/JordiPijuan/Climbing/wiki/School-tables)
 
-## Documentation
+### Documentation
 2. [Project structure :green_book: ](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)
