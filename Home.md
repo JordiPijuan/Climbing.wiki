@@ -1,4 +1,4 @@
-[ :notebook: Schema](https://github.com/JordiPijuan/Climbing/wiki/Schemes)  |  [ :green_book: Documentation](https://github.com/JordiPijuan/Climbing/wiki/Documentation)  |  [ :wrench: Tasks](https://github.com/JordiPijuan/Climbing/wiki/Tasks)
+[ :notebook: Schemes](https://github.com/JordiPijuan/Climbing/wiki/Schemes)  |  [ :green_book: Documentation](https://github.com/JordiPijuan/Climbing/wiki/Documentation)  |  [ :wrench: Tasks](https://github.com/JordiPijuan/Climbing/wiki/Tasks)
 
 ***
 
