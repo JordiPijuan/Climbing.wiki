@@ -1,4 +1,4 @@
-[ :notebook: Schema](https://github.com/JordiPijuan/Climbing/wiki/Database-schema)  |  [ :green_book: Project structure](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)
+[ :notebook: Schema](https://github.com/JordiPijuan/Climbing/wiki/Database-schema)  |  [ :green_book: Project structure](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)  |  [ :wrench: Tasks](https://github.com/JordiPijuan/Climbing/wiki/Tasks)
 
 ***
 
