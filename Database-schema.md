@@ -1,4 +1,4 @@
-[Home :house: ](https://github.com/JordiPijuan/Climbing/wiki)
+[ :house: Home](https://github.com/JordiPijuan/Climbing/wiki)
 
 ***
 
