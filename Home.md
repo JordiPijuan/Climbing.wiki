@@ -15,4 +15,5 @@
 1. [Namespaces :green_book: ](https://github.com/JordiPijuan/Climbing/wiki/Namespaces)
 
 ### Tasks
-1. [ViewModels :wrench: ](https://github.com/JordiPijuan/Climbing/wiki/ViewModels)
+1. [Data layer :pager: ](https://github.com/JordiPijuan/Climbing/wiki/Data-Layer)
+2. [ViewModels :wrench: ](https://github.com/JordiPijuan/Climbing/wiki/ViewModels)
