@@ -1,4 +1,4 @@
-[ :house: Home](https://github.com/JordiPijuan/Climbing/wiki) | [ :notebook: Schemes](https://github.com/JordiPijuan/Climbing/wiki/Schemes)
+[ :house: Home](https://github.com/JordiPijuan/Climbing/wiki/Schools-wiki) | [ :notebook: Schemes](https://github.com/JordiPijuan/Climbing/wiki/Schemes)
 
 ***
 
